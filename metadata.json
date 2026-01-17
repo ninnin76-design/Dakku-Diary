@@ -1,0 +1,7 @@
+{
+  "name": "K-Dakku: Emotion Diary",
+  "description": "A beautiful diary decorating app that allows you to record your daily life with cute stickers, photos, and personalized layouts in a warm pastel-toned environment.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
